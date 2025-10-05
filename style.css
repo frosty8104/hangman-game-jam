@@ -1,0 +1,202 @@
+body {
+    
+}
+.box {
+    height: 200px;
+    left: 80%;
+    position: relative;
+    width: 400px;
+}
+.head {
+    background: none;
+    border: 1px solid #000;
+    border-radius: 50%;
+    height: 40%;
+    left: 20%;
+    position: absolute;
+    top: 60%;
+    width: 20%;
+}
+.eye-left {
+    border: 1px solid #000;
+    border-radius: 50%;
+    height: 20%;
+    left: 15%;
+    position: absolute;
+    top: 20%;
+    width: 20%;
+}
+.eye-left-x {
+    border: 1px solid #000;
+    left: 14%;
+    position: absolute;
+    top: 30.5%;
+    transform: rotate(45deg);
+    width: 20%;
+}
+.eye-left-cross {
+    border: 1px solid #000;
+    left: 15%;
+    position: absolute;
+    top: 30%;
+    transform: rotate(-45deg);
+    width: 20%;    
+}
+.eye-right {
+    border: 1px solid #000;
+    border-radius: 50%;
+    height: 20%;
+    left: 60%;
+    position: absolute;
+    top: 20%;
+    width: 20%;
+}
+.eye-right-x {
+    border: 1px solid #000;
+    left: 60%;
+    position: absolute;
+    top: 30%;
+    transform: rotate(45deg);
+    width: 20%
+}
+.eye-right-cross {
+    border: 1px solid #000;
+    left: 60%;
+    position: absolute;
+    top: 30%;
+    transform: rotate(-45deg);
+    width: 20%;
+}
+.mouth {
+    border: 1px solid #000;
+    border-radius: 50%;
+    height: 40%;
+    left: 27%;
+    position: absolute;
+    top: 45%;
+    width: 40%;
+}
+.mouth-line {
+    border: 1px solid #000;
+    left: 27%;
+    position: absolute;
+    top: 65%;
+    width: 40%;
+}
+.fade::after {
+    border: 1px solid #000;
+    content: "";
+    height: 100%;
+    left: 0;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    transition: opacity 0.5s ease;
+    width: 100%;
+}
+.fade:hover::after {
+    opacity: 0.5;
+}
+.torso {
+    border: 1px solid #000;
+    left: 10%;
+    position: absolute;
+    top: 140%;
+    transform: rotate(90deg);
+    width: 40%;
+}
+.arm-left {
+    border: 1px solid #000;
+    left: 13%;
+    position: absolute;
+    top: 115%;
+    transform: rotate(-45deg);
+    width: 20%;
+}
+.hand-left {
+    border: 1px solid #000;
+    left: 14.5%;
+    position: absolute;
+    top: 136%;
+    transform: rotate(45deg);
+    width: 10%;
+}
+.arm-right {
+    border: 1px solid #000;
+    left: 27%;
+    position: absolute;
+    top: 115%;
+    transform: rotate(45deg);
+    width: 20%;    
+}
+.hand-right {
+    border: 1px solid #000;
+    left: 35.5%;
+    position: absolute;
+    top: 136%;
+    transform: rotate(-45deg);
+    width: 10%;
+}
+.leg-left {
+    border: 1px solid #000;
+    left: 13%;
+    position: absolute;
+    top: 195%;
+    transform: rotate(-45deg);
+    width: 20%;    
+}
+.foot-left {
+    border: 1px solid #000;
+    left: 44.5%;
+    position: absolute;
+    top: 209.5%;
+    transform: rotate(0deg);
+    width: 10%;
+}
+.leg-right {
+    border: 1px solid #000;
+    left: 27%;
+    position: absolute;
+    top:195%;
+    transform: rotate(45deg);
+    width: 20%;    
+}
+.foot-right {
+    border: 1px solid #000;
+    left: 5.5%;
+    position: absolute;
+    top: 209.5%;
+    transform: rotate(0deg);
+    width: 10%;
+}
+.gallows-post {
+    border: 1px solid #000;
+    left: -55%;
+    position: absolute;
+    top: 130%;
+    transform: rotate(90deg);
+    width: 100%;
+}
+.gallows-top {
+    border: 1px solid #000;
+    left: -5%;
+    position: absolute;
+    top: 30%;
+    width: 34%;
+}
+.gallows-crosspiece {
+    border: 1px solid #000;
+    left: -6%;
+    position: absolute;
+    top: 37%;
+    transform: rotate(-45deg);
+    width: 10%;
+}
+.gallows-noose {
+    border: 1px solid #000;
+    left: 22%;
+    position: absolute;
+    top: 45%;
+    transform: rotate(90deg);
+    width: 15%;
+}
